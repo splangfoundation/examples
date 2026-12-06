@@ -17,4 +17,3 @@ Official example programs and showcase projects written in the **SP Programming 
 
 - Core toolchain: https://github.com/splangfoundation/splang
 - Documentation: https://docs.splang.shantopaul.com
-- Original monorepo history: https://github.com/shantopaul/SP-Language
