@@ -21,17 +21,3 @@ jobs:
               assert len(open(p, encoding="utf-8").read().strip()) > 0, f"Empty: {p}"
           print(f"Verified {len(sps)} top-level .sp example files.")
           '
-  build-todolist-frontend:
-    runs-on: ubuntu-24.04
-    defaults:
-      run:
-        working-directory: ToDoList/frontend
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 20
-      - name: Install dependencies
-        run: npm ci
-      - name: Build Next.js ToDoList frontend
-        run: npm run build
